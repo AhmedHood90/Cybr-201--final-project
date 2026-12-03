@@ -1,0 +1,156 @@
+/* This is the normal color pallete for retro website: Oxford Blue, Teal, Peach Yellow, Sandy Brown and Giants Orange. */
+/* For a darker scheme, there are these colors: Fire Engine Red, Giants Orange, Tangerine, Brown, Sepia. */
+/* For a brigther filter, there is: Comfort Mystic Blue, Pastel Light Teal, White Coffee, Bermuda Beige, Matte Sky Blue, Matte Copper. */
+
+/* h1 and h2 headers will be the same color. I will add another for h3 and h4, though I don't think it's necessary.
+It'll just be a placeholder for any other element that needs a color. */
+
+h1, h2, footer {
+    /* Uncomment below for darker scheme. */
+    /* color: firebrick; */
+
+    /* Uncomment below for brighter filter. */
+    /*color: #6868AC; */
+
+    color: #002147;
+    /* Feel free to suggest another font. This was just one of the options I saw online for retro fonts. */
+    font-family: 'Titania', serif;
+    /* Add in font-weight if too small. */
+}
+
+h3, h4 {
+    /* Uncomment below for darker scheme */
+    /* color: #F28500; */
+
+    /* Uncomment below for brighter filter. */
+    /* color: #85B4B4; */
+
+    color: teal;
+    /* Same comments as above apply here. */
+    font-family: 'Titania', serif;
+}
+
+p {
+    /* Uncomment below for darker scheme */
+    /* color: brown; */
+
+
+    color: white;
+
+    /* This color might be a bit too light. If it needs to change, replace sandybrown with orangered. */
+    /* color: orangered; */
+    /* Feel free to change font. */
+    font-family: 'Cambria', serif;
+}
+
+/* This is the color for the list items on the first page. */
+li {
+    color: white;
+    font-family: 'Cambria', serif;
+}
+
+a:hover {
+    color: red;
+}
+
+/* This is in case, the box doesn't show around it. */
+a:focus {
+    text-decoration: underline;
+}
+
+/* I was asked to create a 'box' around the text on the first page. */
+/* For this to work, I need the text to either have an id or a class. Format should look like below. */
+/* <p id= "idName" class= "className"> </p> */
+
+/* This is a just a placeholder id name. */
+
+.text-box {
+    /* These are all placeholder measurements. Feel free to change them. */
+
+    border: 3px solid black;
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    background-color: #546270;
+}
+
+/* I will also do this for the list items. Please follow the format below. */
+/* <ul id= "idName" class= "className"> </ul> */
+
+/* Again, this is a placeholder id name. */
+
+.list-box {
+    /* These are all placeholder measurements. Feel free to change them. */
+
+    border: 3px solid black;
+    width: 400px;
+    padding: 20px;
+    margin: 10px;
+    background-color: #546270;
+}
+
+/* I do not, at the time of creating this, know about any other element. If there are any more elements, uncomment the colors below. */
+/* color: #D19C79; */
+
+/* Uncomment below for darker scheme. */
+/* color: #704214; */
+
+/* Uncomment below for bright filter. */
+/* color: #B47963; */
+
+/* I'm not sure what's going in the gridbox. This is just a bare bones grid layout. Uncomment and edit whenever ready to use. */
+/* Assuming this is for pictures and there will be one per column below. */
+
+#grid-container
+{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+figure
+{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    padding: 5px;
+    margin: 10px ;
+    border: 1px solid black;
+}
+
+/* I have to add styles for buttons for my part. I'm assuming there is only the submit button for Spot the Phish; don't know how
+if there are next buttons or how pages are being naviagted. */
+/* So, I'll only add styling for submit button and if there are any more buttons or links, it will be added later on. */
+
+#submitButton
+{
+    width: 200px;
+    background-color: #c40234;
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+}
+
+/* Changes color when hovered over as mentioned by requirements. */
+#submitButton:hover
+{
+    background-color: darkred;
+}
+
+/* This is for the 'Next Email' button I saw. */
+
+#nextButton
+{
+    width: 200px;
+    background-color: #c40234;
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+}
+
+/* Changes color when hovered over as mentioned by requirements. */
+#nextButton:hover
+{
+    background-color: darkred;
+}

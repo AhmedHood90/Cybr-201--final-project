@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Spot the Phish - Game</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Spot the Phish</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="examples.html">Examples</a> |
+        <a href="game.html">Games</a> |
+    </nav>
+
+    <p>Look at the email below. Is it a phishing email?</p>
+
+    <div class="game-container">
+
+        <img id="emailImage" src="email1.png"
+             alt="Example email">
+
+        <h3>Is this email a phishing attempt?</h3>
+
+        <form id="phishForm">
+            <label>
+                <input type="radio" name="answer" value="yes">
+                Yes
+            </label>
+
+            <label>
+                <input type="radio" name="answer" value="no">
+                No
+            </label>
+
+            <br><br>
+
+            <button type="submit" id="submitButton" >Submit Answer</button>
+        </form>
+
+        <div id="feedback"></div>
+
+        <div id="score">Score: 0 / 0</div>
+
+        <button id="nextButton" hidden>Next Email</button>
+
+    </div>
+
+    <a href="index.html">Return to Home Page</a>
+
+    <h1>Game Results</h1>
+
+    <p>Enter your email to save game results:</p>
+
+    <form id="emailForm">
+
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <button type="submit" id="submitButton">Submit</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <script>
+        document.getElementById("emailForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let email = document.getElementById("email").value.trim();
+
+            if (email === "") {
+                document.getElementById("result").textContent = "Please enter your email.";
+            }
+            else if (!email.includes("@") || !email.includes(".")) {
+                document.getElementById("result").textContent = "Please enter a valid email.";
+            }
+            else {
+                document.getElementById("result").textContent = "Thank you! Your results have been saved.";
+            }
+
+        });
+    </script>
+
+</body>
+
+<footer>
+    <p>Spot the Phish | CYBR 201 Group Project</p>
+</footer>
+
+</html>
